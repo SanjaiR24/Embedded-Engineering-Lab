@@ -86,7 +86,7 @@ The measured gate levels agree with the expected comparator polarity at these tw
 4. Set RV1 to 7%, start simulation, and vary the LM35 setting between 34°C and 36°C.
 5. Measure gate voltage relative to the common ground; compare with the recorded results.
 
-The original Proteus .pdsprj file is not included in this documentation package; add it to the repository when available.
+The original Proteus project file (.pdsprj) is included in this repository for simulation and reproduction.
 
 ## Limitations and future improvements
 
